@@ -1,0 +1,158 @@
+/*
+  HBnB Evolution - Simple Web Client styles
+*/
+
+:root {
+    --hbnb-orange: #ff9500;
+    --text-dark: #222;
+    --text-muted: #555;
+    --bg-page: #f4f4f4;
+    --card-bg: #fff;
+    --card-border: #ddd;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--hbnb-orange);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    height: 40px;
+}
+
+.login-button {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 2rem;
+    flex: 1;
+}
+
+nav a {
+    color: var(--text-dark);
+    text-decoration: none;
+    margin-left: 1rem;
+}
+
+footer {
+    background-color: var(--hbnb-orange);
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Required fixed parameters: margin 20px, padding 10px,
+   border 1px solid #ddd, border-radius 10px */
+.place-card,
+.review-card {
+    background-color: var(--card-bg);
+    margin: 20px;
+    padding: 10px;
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.place-card h2,
+.review-card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.details-button {
+    background-color: var(--hbnb-orange);
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+#filter {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#places-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.place-card {
+    width: 250px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.place-details {
+    background-color: var(--card-bg);
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.place-info p {
+    margin: 0.75rem 0;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+form input,
+form textarea,
+form select {
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border: 1px solid var(--card-border);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+form button[type="submit"] {
+    margin-top: 1.5rem;
+    background-color: var(--hbnb-orange);
+    color: #fff;
+    border: none;
